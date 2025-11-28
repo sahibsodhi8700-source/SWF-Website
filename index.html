@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sarvshiva Welfare Foundation - Home</title>
+
+  <!-- Font Awesome for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI', Tahoma, sans-serif;}
+    body{background:#f9fdf9;color:#222;}
+
+    /* Navbar */
+    nav{
+      background:linear-gradient(to right,#003366,#006400);
+      color:#fff;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:10px 20px;
+      position:sticky;
+      top:0;
+      z-index:1000;
+      flex-wrap: wrap;
+    }
+    .nav-left{display:flex;align-items:center;gap:10px;}
+    .nav-left img{width:50px;height:50px;border-radius:5px;}
+    nav h1{font-size:1.3rem;}
+    
+    #nav-links {
+      list-style:none;
+      display:flex;
+      gap:10px;
+    }
+    #nav-links li a{
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      padding:6px 10px;
+      display:inline-block;
+      transition:0.3s;
+    }
+    #nav-links li a:hover{color:#a5f0a5;}
+    .donate-btn a, .join-btn a{
+      background:#28a745;
+      border-radius:5px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+    .donate-btn a:hover, .join-btn a:hover{background:#218838;}
+
+    /* Hamburger */
+    .hamburger{
+      display:none;
+      font-size:1.5rem;
+      cursor:pointer;
+    }
+
+    /* Hero */
+    .hero{
+      position:relative;
+      height:80vh;
+      text-align:center;
+      color:white;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      overflow:hidden;
+      flex-direction:column;
+      padding:20px;
+    }
+    .hero video{
+      position:absolute;
+      top:0; left:0;
+      width:100%; height:100%;
+      object-fit:cover;
+      z-index:0;
+    }
+    .hero-content{
+      position:relative;
+      z-index:1;
+      max-width:800px;
+    }
+    .hero h2{font-size:2.8rem;margin-bottom:10px;}
+    .hero p{font-size:1.2rem;margin-bottom:10px;}
+    .motto{font-style:italic;color:#90ee90;font-size:1.4rem;margin-bottom:15px;}
+    .hero::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background: rgba(0,51,102,0.5);
+      z-index:0;
+    }
+
+    /* Fancy Fixed Social Bar */
+    .social-bar{
+      position:fixed;
+      top:40%;
+      right:0;
+      display:flex;
+      flex-direction:column;
+      background:transparent;
+      border-radius:8px 0 0 8px;
+      z-index:999;
+    }
+    .social-bar a{
+      position:relative;
+      color:white;
+      font-size:1.5rem;
+      padding:15px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      transition:0.3s;
+      margin:2px 0;
+      background:rgba(0,51,102,0.8);
+      border-radius:5px 0 0 5px;
+    }
+    .social-bar a:hover{
+      background:#28a745;
+      color:white;
+    }
+    .social-bar a span{
+      position:absolute;
+      right:100%;
+      margin-right:10px;
+      background:rgba(0,0,0,0.8);
+      padding:5px 10px;
+      border-radius:5px;
+      white-space:nowrap;
+      opacity:0;
+      transition:0.3s;
+      color:white;
+      font-size:0.9rem;
+    }
+    .social-bar a:hover span{
+      opacity:1;
+      right:110%;
+    }
+
+    /* Sections */
+    section{padding:60px 40px;text-align:center;}
+    section h2{color:#4cc80e;margin-bottom:30px;}
+
+    /* Drives cards */
+    .drive-cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+      max-width:1000px;
+      margin:auto;
+    }
+    .card{
+      background:#e9f9e9;padding:20px;border-radius:10px;
+      box-shadow:0 2px 5px rgba(0,0,0,0.1);
+      transition:transform 0.3s ease;
+    }
+    .card:hover{transform:translateY(-5px);}
+    .card h3{margin-bottom:10px;color:#006400;}
+
+    /* Team preview */
+    .team-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      max-width:1000px;
+      margin:auto;
+    }
+    .team-card{
+      background:#fff;padding:20px;border-radius:10px;
+      box-shadow:0 2px 6px rgba(0,0,0,0.15);
+      transition:transform 0.3s ease;text-align:center;
+    }
+    .team-card:hover{transform:translateY(-5px);}
+    .team-card img{
+      width:120px;height:120px;border-radius:50%;object-fit:cover;
+      margin-bottom:15px;border:3px solid #006400;
+    }
+    .team-card h3{color:#003366;margin-bottom:8px;}
+    .team-card p{font-size:0.95rem;color:#444;}
+
+    /* Footer */
+    footer{background:#003366;color:white;text-align:center;padding:20px;margin-top:40px;}
+
+    /* Mobile Styles */
+    @media (max-width:768px){
+      #nav-links {
+        flex-direction: column;
+        width: 100%;
+        display: none;
+        margin-top: 10px;
+        background: #003366;
+        border-radius: 5px;
+      }
+      #nav-links li {text-align:center;}
+      .hamburger{display:block;}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="nav-left">
+      <img src="sarvshiva_welfare_association_logo.jpeg" alt="Logo">
+      <h1>Sarvshiva Welfare Foundation</h1>
+    </div>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <i class="fas fa-bars"></i>
+    </div>
+
+    <!-- Menu Links -->
+    <ul id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="drives.html">Our Drives</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="certifications.html">Certifications</a></li>
+      <li><a href="team.html">Our Team</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li class="join-btn"><a href="join.html">Join Us</a></li>
+      <li class="donate-btn"><a href="https://forms.gle/hLNsxdCs1k8hqy769">Donate</a></li>
+    </ul>
+  </nav>
+
+  <!-- Fixed Fancy Social Bar -->
+  <div class="social-bar">
+    <a href="https://www.instagram.com/sarvshivawelfarefoundation?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
+      <i class="fab fa-instagram"></i><span>Instagram</span>
+    </a>
+    <a href="https://www.linkedin.com/company/sarvshiva-welfare-association/" target="_blank">
+      <i class="fab fa-linkedin"></i><span>LinkedIn</span>
+    </a>
+    <a href="#" target="_blank"><i class="fab fa-youtube"></i><span>YouTube</span></a>
+    <a href="https://wa.me/919810205013" target="_blank">
+      <i class="fab fa-whatsapp"></i><span>WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <video autoplay muted loop class="hero-video">
+      <source src="final prakash.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <div class="hero-content">
+      <h2>Serving Humanity with Compassion</h2>
+      <p class="motto">Led by youth, driven by heart</p>
+      <p>Empowering underprivileged communities through education, care, and sustainability.</p>
+    </div>
+  </section>
+
+  <!-- About snippet -->
+  <section>
+    <h2>About Us</h2>
+    <p>Sarvshiva Welfare Foundation is a youth-led non-profit organization working for the welfare of underprivileged communities in Delhi and Himachal Pradesh. Our volunteers are driven by compassion and a vision for a better future.</p>
+    <a href="about.html" style="color:#28a745;text-decoration:none;font-weight:bold;">Read More</a>
+  </section>
+
+  <!-- Featured Drives -->
+  <section>
+    <h2>Our Drives</h2>
+    <div class="drive-cards">
+      <div class="card">
+        <h3>Child Welfare</h3>
+        <p>Educational initiatives and creative competitions for children.</p>
+      </div>
+      <div class="card">
+        <h3>Food & Ration</h3>
+        <p>Ration and clothing drives to support elderly and families in need.</p>
+      </div>
+      <div class="card">
+        <h3>Environment</h3>
+        <p>Clean-up drives and awareness campaigns for a sustainable future.</p>
+      </div>
+      <div class="card">
+        <h3>Community Events</h3>
+        <p>Chabeel distribution, talent hunts, and sports tournaments.</p>
+      </div>
+    </div>
+    <a href="drives.html" style="color:#28a745;text-decoration:none;font-weight:bold;margin-top:15px;display:inline-block;">View All Drives</a>
+  </section>
+
+  <!-- Team preview -->
+  <section>
+    <h2>Our Team</h2>
+    <div class="team-grid">
+      <div class="team-card">
+        <img src="anant.jpg" alt="Anant Gogia">
+        <h3>Anant Gogia</h3>
+        <p>Director. Focused on environmental sustainability and social inclusivity initiatives.</p>
+      </div>
+    </div>
+    <a href="team.html" style="color:#28a745;text-decoration:none;font-weight:bold;margin-top:15px;display:inline-block;">Meet Full Team</a>
+  </section>
+
+  <!-- Donate & Join CTA -->
+  <section style="background:#e9f9e9;padding:60px 40px;text-align:center;">
+    <h2 style="color:#006400;">Support Our Cause</h2>
+    <p>Your small contribution can bring big changes in someone’s life.</p>
+    <a href="join.html" style="background:#28a745;color:white;padding:12px 25px;border-radius:5px;text-decoration:none;font-size:1.2rem;font-weight:bold;display:inline-block;margin-top:15px;margin-right:15px;">Join Us</a>
+    <a href="https://forms.gle/hLNsxdCs1k8hqy769" style="background:#28a745;color:white;padding:12px 25px;border-radius:5px;text-decoration:none;font-size:1.2rem;font-weight:bold;display:inline-block;margin-top:15px;">Donate Now</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Sarvshiva Welfare Foundation. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function toggleMenu(){
+      const links = document.getElementById('nav-links');
+      if(links.style.display === 'flex'){
+        links.style.display = 'none';
+      } else {
+        links.style.display = 'flex';
+      }
+    }
+  </script>
+
+</body>
+</html>
+``

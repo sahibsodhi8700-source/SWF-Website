@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sarvshiva Welfare Foundation - Our Drives</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI', Tahoma, sans-serif;}
+    body{background:#f9fdf9;color:#222;}
+
+    /* Navbar */
+    nav{
+      background:linear-gradient(to right,#003366,#006400);
+      color:#fff;padding:15px 40px;
+      display:flex;justify-content:space-between;align-items:center;
+      position:sticky;top:0;z-index:1000;
+    }
+    .nav-left{
+      display:flex;align-items:center;gap:10px;
+    }
+    .nav-left img{
+      width:50px;height:50px;border-radius:5px;
+    }
+    nav h1{font-size:1.5rem;}
+    nav ul{list-style:none;display:flex;gap:20px;}
+    nav ul li a{color:white;text-decoration:none;font-weight:bold;transition:0.3s;}
+    nav ul li a:hover{color:#a5f0a5;}
+    .donate-btn a{background:#28a745;padding:8px 15px;border-radius:5px;font-weight:bold;}
+    .donate-btn a:hover{background:#218838;}
+
+    /* Page header */
+    .page-header{
+      text-align:center;
+      padding:60px 20px;
+      background:#003366;
+      color:white;
+    }
+    .page-header h2{font-size:2.5rem;}
+    .page-header p{font-size:1.2rem;margin-top:10px;}
+
+    /* Search bar */
+    .search-container{
+      text-align:center;
+      margin:30px 0;
+    }
+    #searchInput{
+      padding:10px 15px;
+      width:80%;
+      max-width:400px;
+      border-radius:8px;
+      border:1px solid #ccc;
+      font-size:1rem;
+    }
+
+    /* Drive cards */
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:25px;
+      max-width:1200px;
+      margin:0 auto 50px;
+      padding:0 20px;
+    }
+    .card{
+      background:#e9f9e9;padding:20px;border-radius:10px;
+      box-shadow:0 2px 6px rgba(0,0,0,0.15);
+      transition:transform 0.3s ease, box-shadow 0.3s ease;
+      position:relative;
+    }
+    .card:hover{
+      transform:translateY(-5px);
+      box-shadow:0 4px 12px rgba(0,0,0,0.25);
+    }
+    .card h2{color:#006400;margin-bottom:10px;}
+    .card p{font-size:0.95rem;color:#444;line-height:1.5;margin-bottom:10px;}
+    .read-more{cursor:pointer;color:#28a745;font-weight:bold;text-decoration:none;}
+    .view-photos{
+      display:inline-block;
+      margin-top:10px;
+      padding:10px 20px;
+      background:#006400;
+      color:white;
+      border-radius:5px;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+    .view-photos:hover{background:#004d00;}
+
+    /* Footer */
+    footer{background:#003366;color:white;text-align:center;padding:20px;margin-top:40px;}
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="nav-left">
+      <img src="sarvshiva_welfare_association_logo.jpeg" alt="Logo">
+      <h1>Sarvshiva Welfare Foundation</h1>
+    </div>
+    <ul>
+      <li><a href="">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="drives.html">Our Drives</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="certifications.html">Certifications</a></li>
+      <li><a href="team.html">Our Team</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li class="donate-btn"><a href="donate.html">Donate</a></li>
+    </ul>
+  </nav>
+
+  <!-- Page header -->
+  <div class="page-header">
+    <h2>Our Drives</h2>
+    <p>Discover the initiatives led by Sarvshiva Welfare Foundation</p>
+  </div>
+
+  <!-- Search bar -->
+  <div class="search-container">
+    <input type="text" id="searchInput" placeholder="Search Drives...">
+  </div>
+
+  <!-- Drive cards -->
+  <div class="grid">
+    <div class="card">
+      <h2>Plantation and Cleanliness Drive</h2>
+      <p>We organize community cleanups and plant trees to promote environmental awareness and sustainability in local neighborhoods.</p>
+      <p class="more" style="display:none;">Volunteers engage in planting saplings, removing waste, and creating awareness about cleanliness. This fosters community participation and eco-friendly practices.</p>
+      <a class="read-more">Read More</a>
+      <br>
+      <a href="#" class="view-photos">View Photos</a>
+    </div>
+
+    <div class="card">
+      <h2>Pad Distribution Drive</h2>
+      <p>We distribute sanitary pads to underprivileged women and girls to ensure menstrual hygiene and health awareness.</p>
+      <p class="more" style="display:none;">This drive includes educating women on proper usage and disposal, reducing health risks, and promoting dignity and hygiene.</p>
+      <a class="read-more">Read More</a>
+      <br>
+      <a href="#" class="view-photos">View Photos</a>
+    </div>
+
+    <div class="card">
+      <h2>Clothes Distribution Drive</h2>
+      <p>Collecting and distributing clothes to underprivileged families to provide warmth and comfort during harsh seasons.</p>
+      <p class="more" style="display:none;">We organize community donations, sort and sanitize clothes, and ensure they reach those in need efficiently.</p>
+      <a class="read-more">Read More</a>
+      <br>
+      <a href="#" class="view-photos">View Photos</a>
+    </div>
+
+    <div class="card">
+      <h2>Blind School Drive</h2>
+      <p>Engaging with visually impaired children to provide educational materials, recreational activities, and emotional support.</p>
+      <p class="more" style="display:none;">This drive includes games, story-telling, and skill-building workshops to enhance their learning and social experience.</p>
+      <a class="read-more">Read More</a>
+      <br>
+      <a href="#" class="view-photos">View Photos</a>
+    </div>
+
+    <div class="card">
+      <h2>Plantation Drive</h2>
+      <p>Planting trees in urban and rural areas to combat deforestation and promote greenery.</p>
+      <p class="more" style="display:none;">We organize students, volunteers, and community members to plant saplings and educate locals about tree care and environmental benefits.</p>
+      <a class="read-more">Read More</a>
+      <br>
+      <a href="#" class="view-photos">View Photos</a>
+    </div>
+
+    <div class="card">
+      <h2>Drawing Competition</h2>
+      <p>Encouraging creativity among children through themed drawing competitions.</p>
+      <p class="more" style="display:none;">We provide materials and organize events where children can showcase their imagination and artistic skills, fostering self-expression.</p>
+      <a class="read-more">Read More</a>
+      <br>
+      <a href="#" class="view-photos">View Photos</a>
+    </div>
+
+    <div class="card">
+      <h2>Dance Competition</h2>
+      <p>Organizing dance events to nurture talent and boost confidence among underprivileged youth.</p>
+      <p class="more" style="display:none;">Participants are encouraged to showcase cultural and modern dance forms, creating joy and inspiration within the community.</p>
+      <a class="read-more">Read More</a>
+      <br>
+      <a href="#" class="view-photos">View Photos</a>
+    </div>
+
+    <div class="card">
+      <h2>Old Age Home Drive</h2>
+      <p>Visiting and supporting elderly residents through donations, care packages, and interactive sessions.</p>
+      <p class="more" style="display:none;">Volunteers engage in storytelling, health checkups, and social interaction to brighten the lives of seniors.</p>
+      <a class="read-more">Read More</a>
+      <br>
+      <a href="#" class="view-photos">View Photos</a>
+    </div>
+
+    <div class="card">
+      <h2>Sports Tournament</h2>
+      <p>Organizing tournaments to promote fitness, teamwork, and healthy competition among youth.</p>
+      <p class="more" style="display:none;">Events include cricket, football, and other games encouraging participation, discipline, and camaraderie.</p>
+      <a class="read-more">Read More</a>
+      <br>
+      <a href="#" class="view-photos">View Photos</a>
+    </div>
+
+    <div class="card">
+      <h2>Food Donation Drive</h2>
+      <p>Providing nutritious meals to underprivileged families and individuals in need.</p>
+      <p class="more" style="display:none;">This includes preparation, packaging, and distribution, ensuring food reaches those facing hunger and malnutrition.</p>
+      <a class="read-more">Read More</a>
+      <br>
+      <a href="#" class="view-photos">View Photos</a>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Sarvshiva Welfare Foundation. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Toggle Read More
+    const readMoreBtns = document.querySelectorAll('.read-more');
+    readMoreBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const moreText = btn.previousElementSibling;
+        if(moreText.style.display === "block"){
+          moreText.style.display = "none";
+          btn.textContent = "Read More";
+        } else {
+          moreText.style.display = "block";
+          btn.textContent = "Read Less";
+        }
+      });
+    });
+
+    // Search/filter drives
+    const searchInput = document.getElementById('searchInput');
+    const cards = document.querySelectorAll('.card');
+
+    searchInput.addEventListener('keyup', () => {
+      const filter = searchInput.value.toLowerCase();
+      cards.forEach(card => {
+        const title = card.querySelector('h2').textContent.toLowerCase();
+        if(title.includes(filter)){
+          card.style.display = "";
+        } else {
+          card.style.display = "none";
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

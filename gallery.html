@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery - Sarvshiva Welfare Foundation</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI', Tahoma, sans-serif;}
+    body{background:#f9fdf9;color:#222;}
+
+    /* Navbar */
+    nav{
+      background:linear-gradient(to right,#003366,#006400);
+      color:#fff;
+      padding:15px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+      z-index:1000;
+      flex-wrap:wrap;
+    }
+    .nav-left{display:flex;align-items:center;gap:10px;}
+    .nav-left img{width:50px;height:50px;border-radius:5px;}
+    nav h1{font-size:1.5rem;}
+    nav ul{
+      list-style:none;
+      display:flex;
+      gap:20px;
+    }
+    nav ul li a{
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+    nav ul li a:hover{color:#a5f0a5;}
+    .donate-btn a, .join-btn a{
+      background:#28a745;
+      padding:8px 15px;
+      border-radius:5px;
+      font-weight:bold;
+    }
+    .donate-btn a:hover, .join-btn a:hover{background:#218838;}
+
+    /* Hamburger */
+    #navToggle{
+      display:none;
+      font-size:1.5rem;
+      cursor:pointer;
+    }
+    @media screen and (max-width:768px){
+      nav ul{
+        flex-direction:column;
+        width:100%;
+        display:none;
+      }
+      nav ul.show{
+        display:flex;
+      }
+      #navToggle{
+        display:block;
+      }
+    }
+
+    /* Page header */
+    .page-header{
+      text-align:center;
+      padding:80px 20px;
+      background:#003366;
+      color:white;
+    }
+    .page-header h2{font-size:2.5rem;margin-bottom:10px;}
+    .page-header p{font-size:1.2rem;color:#90ee90;}
+
+    /* Gallery Card */
+    .gallery-container{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:50px 20px;
+    }
+    .gallery-card{
+      background:#e9f9e9;
+      padding:30px;
+      border-radius:10px;
+      text-align:center;
+      box-shadow:0 4px 10px rgba(0,0,0,0.2);
+      transition:transform 0.3s ease;
+      max-width:500px;
+    }
+    .gallery-card:hover{
+      transform:translateY(-5px);
+    }
+    .gallery-card h3{
+      color:#006400;
+      margin-bottom:15px;
+    }
+    .gallery-card p{
+      font-size:1rem;
+      margin-bottom:20px;
+      color:#444;
+    }
+    .gallery-card a{
+      background:#28a745;
+      color:white;
+      padding:12px 25px;
+      border-radius:5px;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+    .gallery-card a:hover{
+      background:#218838;
+    }
+
+    /* Footer */
+    footer{background:#003366;color:white;text-align:center;padding:20px;margin-top:40px;}
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="nav-left">
+      <img src="sarvshiva_welfare_association_logo.jpeg" alt="Logo">
+      <h1>Sarvshiva Welfare Foundation</h1>
+    </div>
+    <i class="fas fa-bars" id="navToggle"></i>
+    <ul id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="drives.html">Our Drives</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="certifications.html">Certifications</a></li>
+      <li><a href="team.html">Our Team</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li class="join-btn"><a href="join.html">Join Us</a></li>
+      <li class="donate-btn"><a href="https://forms.gle/hLNsxdCs1k8hqy769">Donate</a></li>
+    </ul>
+  </nav>
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <h2>Gallery</h2>
+    <p>Explore photos of our drives and events</p>
+  </div>
+
+  <!-- Gallery Card -->
+  <div class="gallery-container">
+    <div class="gallery-card">
+      <h3>View Our Drive Photos</h3>
+      <p>Click below to open our Google Drive folder containing all event and drive photos.</p>
+      <a href="https://drive.google.com/drive/folders/15Ru1_J6oBKTU0nZvbeZwvmOx7Eu348vb" target="_blank">Open Gallery</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Sarvshiva Welfare Foundation. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Hamburger toggle
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    navToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+  </script>
+
+</body>
+</html>

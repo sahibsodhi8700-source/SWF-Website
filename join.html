@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sarvshiva Welfare Foundation - Join Us</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI', Tahoma, sans-serif;}
+    body{background:#f9fdf9;color:#222;}
+
+    /* Navbar */
+    /* Navbar */
+    nav{
+      background:linear-gradient(to right,#003366,#006400);
+      color:#fff;padding:15px 25px;
+      display:flex;justify-content:space-between;align-items:center;
+      position:sticky;top:0;z-index:1000;
+    }
+    .nav-left{display:flex;align-items:center;gap:10px;}
+    .nav-left img{width:45px;height:45px;border-radius:5px;}
+    nav h1{font-size:1.3rem;}
+    nav ul{list-style:none;display:flex;gap:18px;}
+    nav ul li a{color:white;text-decoration:none;font-weight:bold;transition:0.3s;}
+    nav ul li a:hover{color:#a5f0a5;}
+    .donate-btn a,.join-btn a{background:#28a745;padding:8px 15px;border-radius:5px;font-weight:bold;}
+    .donate-btn a:hover,.join-btn a:hover{background:#218838;}
+
+    /* Hamburger */
+    .hamburger{
+      display:none;
+      flex-direction:column;
+      cursor:pointer;
+    }
+    .hamburger div{
+      width:25px;
+      height:3px;
+      background:white;
+      margin:4px;
+      transition:0.3s;
+    }
+
+    /* Responsive Navbar */
+    @media(max-width:850px){
+      nav ul{
+        display:none;
+        flex-direction:column;
+        width:100%;
+        background:#003366;
+        position:absolute;
+        top:70px;
+        left:0;
+        padding:15px 0;
+        border-top:2px solid #006400;
+      }
+      nav ul.show{display:flex;}
+      nav ul li{text-align:center;margin:10px 0;}
+      .hamburger{display:flex;}
+    }
+
+    /* Hero Section */
+    .page-hero{
+      position:relative;
+      height:40vh;
+      text-align:center;
+      color:white;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-direction:column;
+      background: url('join_us_bg.jpg') center/cover no-repeat;
+    }
+    .page-hero h2{font-size:2.5rem;}
+    .page-hero p{font-size:1.2rem;margin-top:10px;}
+    .page-hero::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background: rgba(0,51,102,0.5);
+    }
+    .page-hero > * {position:relative; z-index:1;}
+
+    /* Cards Section */
+    .cards-section{
+      padding:60px 40px;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:30px;
+      max-width:1000px;
+      margin:auto;
+    }
+    .join-card{
+      background:#e9f9e9;
+      padding:30px 20px;
+      border-radius:10px;
+      box-shadow:0 3px 8px rgba(0,0,0,0.15);
+      text-align:center;
+      transition:transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .join-card:hover{
+      transform:translateY(-5px);
+      box-shadow:0 6px 15px rgba(0,0,0,0.25);
+    }
+    .join-card h3{color:#006400;margin-bottom:15px;}
+    .join-card p{font-size:1rem;color:#444;margin-bottom:20px;}
+    .join-card a{
+      background:#28a745;
+      color:white;
+      padding:12px 25px;
+      border-radius:5px;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+    .join-card a:hover{
+      background:#218838;
+    }
+
+    /* Footer */
+    footer{background:#003366;color:white;text-align:center;padding:20px;margin-top:40px;}
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+   <nav>
+    <div class="nav-left">
+      <img src="sarvshiva_welfare_association_logo.jpeg" alt="Logo">
+      <h1>Sarvshiva Welfare Foundation</h1>
+    </div>
+
+    <div class="hamburger" id="hamburger">
+      <div></div><div></div><div></div>
+    </div>
+
+    <ul id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="drives.html">Our Drives</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="certifications.html">Certifications</a></li>
+      <li><a href="team.html">Our Team</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li class="join-btn"><a href="join.html">Join Us</a></li>
+      <li class="donate-btn"><a href="https://forms.gle/hLNsxdCs1k8hqy769">Donate</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="page-hero">
+    <h2>Join Our Movement</h2>
+    <p>Become a part of Sarvshiva Welfare Foundation to serve communities and create impact</p>
+  </section>
+
+  <!-- Cards Section -->
+  <section class="cards-section">
+    <div class="join-card">
+      <h3>Volunteer Form</h3>
+      <p>Join as a volunteer and help us organize events, drives, and community initiatives.</p>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfEFloJ4nPXss6TXVgXoGSdv0JsLy2vwqcZDVUKfCWlLciBDQ/viewform?usp=header" target="_blank">Apply Now</a>
+    </div>
+
+    <div class="join-card">
+      <h3>Internship Form</h3>
+      <p>Apply for an internship to gain hands-on experience in social work, event management, environmental projects, and more.</p>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSd51UT2QlItkFAzMSKy9dXa9QJVL1KWszOMvr5venIKiV0X8w/viewform?fbclid=PAT01DUANVqM5leHRuA2FlbQIxMAABp9prVSrCm6alySiBt5kLNWSDJFmmQ8H0LzmL_dqbtjYvWzltKjpvu4RZR5Up_aem_KL0iKiN9DDQsgdX6G93jqg" target="_blank">Apply Now</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Sarvshiva Welfare Foundation. All rights reserved.</p>
+  </footer>
+
+ <script>
+    // Hamburger toggle
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+
+    // Read More toggle
+    const readMoreBtns = document.querySelectorAll('.read-more');
+    readMoreBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const moreText = btn.previousElementSibling;
+        if (moreText.style.display === "block") {
+          moreText.style.display = "none";
+          btn.textContent = "Read More";
+        } else {
+          moreText.style.display = "block";
+          btn.textContent = "Read Less";
+        }
+      });
+    });
+
+    // Search/filter drives
+    const searchInput = document.getElementById('searchInput');
+    const cards = document.querySelectorAll('.card');
+    searchInput.addEventListener('keyup', () => {
+      const filter = searchInput.value.toLowerCase();
+      cards.forEach(card => {
+        const title = card.querySelector('h2').textContent.toLowerCase();
+        card.style.display = title.includes(filter) ? "" : "none";
+      });
+    });
+  </script>
+
+</body>
+</html>
